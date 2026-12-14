@@ -1,0 +1,4 @@
+v1.0 - İlk sürüm
+v1.1 - Formüller eklendi
+v1.2 - .exe yapıldı
+v1.3 - public hali

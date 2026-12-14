@@ -1,0 +1,2 @@
+openpyxl gerektirir 
+python py -m pip install openpyxl ile kurulur en garantisi bu 
